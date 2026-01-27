@@ -1,13 +1,14 @@
 {
-  "name": "customTheme",
-  "description": "sheng fix.",
+  "name": "shengFix",
+  "description": "A more blue space theme.",
+  "version": "1.2",
   "authors": [
     {
-      "name": "mortyick",
+      "name": "test",
       "id": "705853948052897813"
     }
   ],
-  "semanticColors": {
+  "theme_color_map": {
     "HEADER_PRIMARY": [
       "#afc7e3",
       "#060607"
@@ -68,14 +69,6 @@
       "#161f28",
       "#f8f9f9"
     ],
-    "BG_BASE_TERTIARY": [
-      "#161f28",
-      "#e3e5e8"
-    ],
-    "BG_BASE_SECONDARY": [
-      "#0b101a",
-      "#f2f3f5"
-    ],
     "BACKGROUND_MOBILE_SECONDARY": [
       "#0b101a",
       "#ffffff"
@@ -120,9 +113,9 @@
       "rgba(0, 0, 0, 0.1)",
       "#f2f2f2"
     ],
-    "CHANNEL_TEXT_AREA_PLACEHOLDER": [
-      "#afc7e3",
-      "#747f8d"
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#111111",
+      "#ebedef"
     ],
     "CHANNELS_DEFAULT": [
       "#c8c8c8",
@@ -132,180 +125,33 @@
       "#babfeb",
       "#161f28"
     ],
-    "TEXT_DANGER": [
-      "#d23c13",
-      "#d23c13"
-    ],
     "KEYBOARD": [
       "#0b101a",
       "#FFFFFF"
-    ],
-    "CHANNEL_ICON": [
-      "#6f96c5",
-      "#4f5660"
-    ],
-    "CHAT_BACKGROUND": [
-      "#0b101a",
-      "#ffffff"
-    ],
-    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
-      "#161f28",
-      "#ebedef"
-    ],
-    "REDESIGN_CHANNEL_CATAGORY_NAME_TEXT": [
-      "#afc7e3",
-      "#747f8d"
-    ],
-    "REDESIGN_CHANNEL_NAME_TEXT": [
-      "#FBFBFB",
-      "#2e3338"
-    ],
-    "CARD_PRIMARY_BG": [
-      "#0b101a",
-      "#ffffff"
-    ],
-    "CARD_SECONDARY_BG": [
-      "#161f28",
-      "#f2f3f5"
-    ],
-    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
-      "#6f96c5",
-      "#6f96c5"
-    ],
-    "REDESIGN_CHAT_INPUT_BACKGROUND": [
-      "#161f28",
-      "#ebedef"
-    ],
-    "REDESIGN_BUTTON_SECONDARY_BORDER": [
-      "#1a242e",
-      "#c7ccd1"
-    ],
-    "BORDER_FAINT": [
-      "#1a242e",
-      "#c7ccd1"
-    ],
-    "BG_BACKDROP": [
-      "transparent",
-      "transparent"
     ]
   },
-  "rawColors": {
-    "PRIMARY_500": "#747f8d",
-    "PRIMARY_100": "#FBFBFB",
-    "PRIMARY_200": "#dcddde",
-    "PRIMARY_230": "#c7ccd1",
-    "PRIMARY_300": "#6a7480",
-    "PRIMARY_360": "#4f5660",
-    "PRIMARY_400": "#2e3338",
-    "PRIMARY_600": "#0b101a",
-    "PRIMARY_630": "#1a242e",
-    "PRIMARY_645": "#13161d",
-    "PRIMARY_660": "#afc7e3",
-    "PRIMARY_700": "#161f28",
-    "PRIMARY_800": "#202735",
-    "BRAND_260": "#babfeb",
-    "BRAND_360": "#6f96c5",
-    "BRAND_500": "#6f96c5",
-    "BRAND_560": "#1a242e",
-    "YELLOW_300": "#c8c8c8",
-    "GREEN_600": "#6f96c5",
-    "RED_400": "#d23c13",
-    "WHITE_500": "#FBFBFB",
-    "PLUM_1": "#747f8d",
-    "PLUM_10": "#161f28",
-    "PLUM_11": "#13161d",
-    "PLUM_13": "#1a242e",
-    "PLUM_15": "#13161d",
-    "PLUM_16": "#202735",
-    "PLUM_17": "#afc7e3",
-    "PLUM_18": "#0b101a20",
-    "PLUM_19": "#6f96c5",
-    "PLUM_20": "#0b101a",
-    "PLUM_21": "#0b101a",
-    "PLUM_22": "#161f28",
-    "PLUM_24": "#161f28",
-    "PLUM_25": "#afc7e3",
-    "PLUM_3": "#dcddde",
-    "PLUM_4": "#6f96c5",
-    "PLUM_6": "#FBFBFB",
-    "PLUM_9": "#c8c8c8",
-    "GREEN_100": "#6f96c5",
-    "GREEN_130": "#6f96c5",
-    "GREEN_160": "#6f96c5",
-    "GREEN_200": "#6f96c5",
-    "GREEN_230": "#6f96c5",
-    "GREEN_260": "#6f96c5",
-    "GREEN_300": "#6f96c5",
-    "GREEN_330": "#6f96c5",
-    "GREEN_345": "#6f96c5",
-    "GREEN_360": "#6f96c5",
-    "GREEN_400": "#6f96c5",
-    "GREEN_430": "#6f96c5",
-    "GREEN_460": "#6f96c5",
-    "GREEN_500": "#6f96c5",
-    "GREEN_530": "#6f96c5",
-    "GREEN_560": "#6f96c5",
-    "GREEN_630": "#6f96c5",
-    "GREEN_660": "#6f96c5",
-    "GREEN_700": "#6f96c5",
-    "GREEN_730": "#6f96c5",
-    "GREEN_760": "#6f96c5",
-    "GREEN_800": "#6f96c5",
-    "GREEN_830": "#6f96c5",
-    "GREEN_860": "#6f96c5",
-    "GREEN_900": "#6f96c5",
-    "GUILD_BOOSTING_PINK": "#babfeb",
-    "GUILD_BOOSTING_PURPLE": "#afc7e3",
-    "GUILD_BOOSTING_PURPLE_FOR_GRADIENTS": "#afc7e3",
-    "RED_260": "#6f96c5",
-    "RED_300": "#6f96c5",
-    "RED_330": "#6f96c5",
-    "RED_345": "#6f96c5",
-    "RED_360": "#6f96c5",
-    "RED_430": "#6f96c5",
-    "RED_460": "#6f96c5",
-    "RED_500": "#6f96c5",
-    "RED_530": "#6f96c5",
-    "RED_560": "#6f96c5",
-    "RED_600": "#6f96c5",
-    "RED_630": "#6f96c5",
-    "RED_660": "#6f96c5",
-    "RED_700": "#6f96c5",
-    "YELLOW_100": "#c8c8c8",
-    "YELLOW_130": "#c8c8c8",
-    "YELLOW_160": "#c8c8c8",
-    "YELLOW_200": "#c8c8c8",
-    "YELLOW_230": "#c8c8c8",
-    "YELLOW_260": "#c8c8c8",
-    "YELLOW_300": "#c8c8c8",
-    "YELLOW_330": "#c8c8c8",
-    "YELLOW_345": "#c8c8c8",
-    "YELLOW_360": "#c8c8c8",
-    "YELLOW_400": "#c8c8c8",
-    "YELLOW_430": "#c8c8c8",
-    "YELLOW_460": "#c8c8c8",
-    "YELLOW_500": "#c8c8c8",
-    "YELLOW_530": "#c8c8c8",
-    "YELLOW_560": "#c8c8c8",
-    "YELLOW_600": "#c8c8c8",
-    "YELLOW_630": "#c8c8c8",
-    "YELLOW_660": "#c8c8c8",
-    "YELLOW_700": "#c8c8c8",
-    "YELLOW_730": "#c8c8c8",
-    "YELLOW_760": "#c8c8c8",
-    "YELLOW_800": "#c8c8c8",
-    "YELLOW_830": "#c8c8c8",
-    "YELLOW_860": "#c8c8c8",
-    "YELLOW_900": "#c8c8c8"
+  "colours": {
+    "PRIMARY_DARK": "#747474",
+    "PRIMARY_DARK_100": "#FFFFFF",
+    "PRIMARY_DARK_200": "#FFFFFF",
+    "PRIMARY_DARK_300": "#B6B6B6",
+    "PRIMARY_DARK_360": "#C8C8C8",
+    "PRIMARY_DARK_400": "#bebee3",
+    "PRIMARY_DARK_500": "#697eab",
+    "PRIMARY_DARK_600": "#0b101a",
+    "PRIMARY_DARK_630": "#1a242e",
+    "PRIMARY_DARK_700": "#13161d",
+    "PRIMARY_DARK_800": "#202735",
+    "BRAND_NEW": "#1a242e",
+    "STATUS_RED": "#6f96c5",
+    "STATUS_GREEN_600": "#6f96c5"
+  },
+  "unsafe_colors": {
+    "CHAT_GREY": "#0b101a"
   },
   "background": {
-    "blur": 0.3,
+    "blur": 0.1,
     "url": "https://raw.githubusercontent.com/IceFire-Fox/my-image-temp/main/chole_summer.jpg",
-    "alpha": 0.8
-  },
-  "plus": {
-    "version": "1.4",
-    "mentionLineColor": "#afc7e3"
-  },
-  "spec": 2
+    "alpha": 1.0
+  }
 }

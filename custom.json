@@ -1,11 +1,11 @@
 {
   "name": "shengFix",
-  "description": "A more blue space theme.",
+  "description": "justTest.",
   "version": "1.2",
   "authors": [
     {
       "name": "test",
-      "id": "705853948052897813"
+      "id": "123123123"
     }
   ],
   "theme_color_map": {
@@ -151,7 +151,7 @@
   },
   "background": {
     "blur": 0.1,
-    "url": "https://raw.githubusercontent.com/IceFire-Fox/my-image-temp/main/chole_summer.jpg",
+    "url": "https://raw.githubusercontent.com/IceFire-Fox/my-image-temp/main/S__90513415_0.jpg",
     "alpha": 1.0
   }
 }

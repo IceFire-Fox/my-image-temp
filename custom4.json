@@ -1,7 +1,7 @@
 {
-  "name": "shengFixv2",
+  "name": "shengFixV3",
   "description": "justTest.",
-  "version": "1.3",
+  "version": "1.4",
   "authors": [
     {
       "name": "test",
@@ -151,7 +151,7 @@
   },
   "background": {
     "blur": 0.1,
-    "url": "https://raw.githubusercontent.com/IceFire-Fox/my-image-temp/main/S__90513416_0.jpg",
+    "url": "https://raw.githubusercontent.com/IceFire-Fox/my-image-temp/main/S__90513415_0.jpg",
     "alpha": 1.0
   }
 }
